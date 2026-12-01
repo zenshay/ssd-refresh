@@ -20,15 +20,15 @@
     "screens": "node tests/screens.mjs"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.6",
-    "@tauri-apps/cli": "^2.12.4",
-    "puppeteer-core": "^25.16.0",
+    "@biomejs/biome": "2.6.9",
+    "@tauri-apps/cli": "^2.12.6",
+    "puppeteer-core": "^25.19.0",
     "typescript": "^6.0.3",
-    "vite": "~8.3.6",
+    "vite": "~8.4.0",
     "yaml": "^2.9.1"
   },
   "dependencies": {
-    "@tauri-apps/api": "^2.1.0"
+    "@tauri-apps/api": "^2.12.5"
   },
   "packageManager": "pnpm@12.14.0"
 }
